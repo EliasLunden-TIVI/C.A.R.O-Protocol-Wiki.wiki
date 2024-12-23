@@ -1,0 +1,1 @@
+Conditions / Afflictions are effects that the player can experience. Deliberating or reinforcing.
