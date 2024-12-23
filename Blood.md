@@ -1,0 +1,1 @@
+Blood is a variable in CARO protocol
