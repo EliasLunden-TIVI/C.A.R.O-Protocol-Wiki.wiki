@@ -43,7 +43,6 @@ Pros:
 - Quick to apply
 - Minimal weight and space
 - Multipurpose (Can treat each injury to some extent)
-- Re-usable
 
 Cons:
 
@@ -51,16 +50,70 @@ Cons:
 - Restricts limb mobility when strapped.
 - If left on too long after bleeding, causes damage to that limb due to blood constraint.
 - Hard to improvise.
-- Only found on HATCHET units and other military personnel.
-- Found rarely in locked medical boxes and lockers.
+> Improvised Tourniquets are single use, weaker and shoddier.
+- Rare
+> Found rarely in locked medical boxes and lockers.
+> Sometimes found on dead corpses and combatants.
 
-Blood clotting stim:
+### OpiMED painkillers
 
-- A blood clotting stim that momentarily coagulates the blood in your veins, decreasing blood loss
+- A opioid, over-the-counter pain medication.
+- White pill bottle
 
 Pros:
 
-- Affects all injuries when aplied
+- Most common of the pain medications
+- Causes the weakest side-effects
+- Light and compact
+
+Cons:
+
+- Weakest positive effects of the pain medications
+- Weakest negative effects of the pain medications
+
+- Side effects that include and are not limited to:
+> Minor vision blurs
+> Minor tremors
+> De-saturated vision
+
+- In prolonged use increases tolerance, weakening the effects
+- Can be overdosed on!
+
+### Morphine stim:
+
+- A potent, medical grade morphine injector. Decreases the effects of pain heavily
+- Blue distinct plastic shell
+
+Pros:
+
+- Strongest positive effects of the pain medications
+
+- Light and compact
+
+Cons:
+
+- Relatively rare
+- Strongest negative effects of the pain medications
+
+- Side effects that include and are not limited to:
+> Medium vision blurs
+> Medium tremors
+> Medium 
+> De-saturated vision
+
+- In prolonged use increases tolerance, weakening the effects
+- Can be overdosed on!
+
+
+### Blood clotting stim:
+
+- A blood clotting stim that momentarily coagulates the blood in your veins, decreasing blood loss.
+- Orange distinct plastic shell.
+
+Pros:
+
+- Affects all injuries when applied
+> Stops bleeding momentarily
 - Extremely strong
 
 Cons:
@@ -69,9 +122,9 @@ Cons:
 > Only found in special medical lock boxes and lockers
 - Cant be improvised
 - Side effects that include and are not limited to:
-> Tremors
-> Halted blood resupply
-> Damaged vision
+> Heavy tremors
+> Halted blood generation
+> Blurred vision
 > Weakened muscles
 - Can be overdosed on, leading to heart failure to death.
 
